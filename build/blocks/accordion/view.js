@@ -1,0 +1,1 @@
+!function(){"use strict";document.querySelectorAll('.gb-accordion[data-allow-multiple="false"]').forEach(e=>{const o=Array.from(e.querySelectorAll(":scope > details"));o.forEach(e=>{e.addEventListener("toggle",()=>{e.open&&o.forEach(o=>{o!==e&&o.open&&o.removeAttribute("open")})})})})}();
